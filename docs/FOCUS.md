@@ -52,3 +52,7 @@
 1. هل تقبل ترتيب الأولويات أعلاه؟
 2. كم ساعة أسبوعياً تقدر تخصص؟
 3. هل لديك مفتاح Claude API جاهز في Make.com؟
+
+## أمان المهارات (2026-12-02)
+- [x] فحص `.claude/skills` بـ SkillSpector وإصلاح `__pycache__`. التفاصيل: `docs/skill-scan-summary.md`.
+- [ ] مراجعة سطر EA5 (نموذج خارجي مدفوع) في `design/SKILL.md`.
